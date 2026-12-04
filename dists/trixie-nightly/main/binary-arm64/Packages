@@ -87,3 +87,25 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  include/raw escape hatches, and command-line argument access.
  This package is published on the nightly channel only.
 
+Package: eniairc
+Architecture: all
+Version: 0.2.1~nightly20261205
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.2.1~nightly20261205_all.deb
+Size: 13618
+MD5sum: a4062b4955367d26657591c5e1b00747
+SHA1: 52bdc0ddb7224e07c6bd4bd04b62f03e2afd66af
+SHA256: 2d9bcc8a1a15475c674e436f3a709f001e466b5cacbb81de6efd5fa46773d588
+SHA512: 160fb00566649203d9c0638c9bb1eaa6da81b4acdaee8b2c3110d22bafe20822eaa09eeb31bced63dd509b0559f465dce187787d68a3d26d023ecef9e0812c3c
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.2 adds typed function signatures, extern
+ declarations for C library functions, ptr/null, string equality,
+ include/raw escape hatches, and command-line argument access.
+ This package is published on the nightly channel only.
+
