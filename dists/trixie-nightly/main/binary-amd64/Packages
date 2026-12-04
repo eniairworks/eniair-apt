@@ -1,0 +1,44 @@
+Package: eniair-shell
+Architecture: amd64
+Version: 0.4.0~nightly20261204
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1329
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~nightly20261204_amd64.deb
+Size: 625356
+MD5sum: f76b22b97a4bc00dedb05dc6a6a43247
+SHA1: de33f051b58b7c358aed3a1fd49b0d5524f68ad1
+SHA256: 8999ca6117984f473231e5ba4cf05add73a5057a36b653ff6ddc913f2a8fdf86
+SHA512: ef34c7d6714fb63daaa4809f63197ad389da8c80f8d6bdcdab14c9fdb14171cbb392761fc6658df6ad019abdf5185c6b019348ca8325ccdf07bc449321d7fe30
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
+Package: eniairc
+Architecture: all
+Version: 0.1.0~nightly20261204
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.1.0~nightly20261204_all.deb
+Size: 9200
+MD5sum: dc6e96a0c7e8cf82cab01b76bffdd397
+SHA1: cc08888aa5700dc72fa8b176fb4205b26ec102b2
+SHA256: 98eb3855a3cb812b49ad35aa1da239a8aefb1b5bc53fe1b14aeb30a8bea7bbf6
+SHA512: 448d486f4557548e01108ba4553fbe46143b0639f62cc17d21dd881628c00da239a0b67405294d652cfda8a774145cb6f5e5bea13141d7b6e72721952a83b15d
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.1 supports int/str, fn/let/if/while/print,
+ defer, and an experimental declarative window syntax generating
+ GTK3 C code. This package is published on the nightly channel only.
+
