@@ -211,6 +211,30 @@ Description: EniairOS compositor and shell (Wayland, wlroots-based)
 
 Package: eniair-shell
 Architecture: arm64
+Version: 0.4.0~dev35
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1971
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Recommends: cups-client, dosfstools
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~dev35_arm64.deb
+Size: 689676
+MD5sum: 1e9f9f215d84f74b6d3894845cf64d23
+SHA1: c5a68cf42f3990dcd6dfeb4ad0397b31a09e60b9
+SHA256: 6b10188d9755a8e83f46018d9ae5ae3376f575ab30b10dcc7ac069b7e7408481
+SHA512: 89b2c4ae07af2895d8e4b90c1129b29588cf6a81e7d0a28d9d220667ed440abe5ad066b0f1150bdce461e1188c86d38b455454abbae17a84a022360b56ac124e
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
+Package: eniair-shell
+Architecture: arm64
 Version: 0.4.0~dev5
 Priority: optional
 Section: x11
