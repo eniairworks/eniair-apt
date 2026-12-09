@@ -67,6 +67,29 @@ Description: EniairOS compositor and shell (Wayland, wlroots-based)
  This package provides the /usr/bin/eniair-shell binary, the
  Wayland session entry and the default effects configuration.
 
+Package: eniair-shell
+Architecture: amd64
+Version: 0.4.0~nightly20261210
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1425
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~nightly20261210_amd64.deb
+Size: 667516
+MD5sum: f1df8ec4f19a5a994f55e37248cd38ef
+SHA1: dca31c443237daee07057ae109213d1acf886a64
+SHA256: 4dc96f434b5d4b5d54906e85632917576c3da53547e9d17dc137bf384f3b0758
+SHA512: edef7a0d5d761afe0e489138c3e5070fb7edbcbd50f8c3f6cad84e5863b76dc32829f485931512d521685a56f377860a5020963f5ab29b042876cbb5d032b959
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
 Package: eniairc
 Architecture: all
 Version: 0.1.0~nightly20261204
@@ -176,5 +199,31 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  casts, sizeof, char/bool types, function values, and a library form
  (files without fn main), enabling staged migration of the shell's
  main.c. Generated C remains plain C with no added runtime.
+ This package is published on the nightly channel only.
+
+Package: eniairc
+Architecture: all
+Version: 0.3.1~nightly20261210
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.3.1~nightly20261210_all.deb
+Size: 20158
+MD5sum: 666f8568256330f899a8e667423e57c3
+SHA1: f524c636222f3285dc95ba17edcc0f42f78274e2
+SHA256: c042613a29f832e12845ac6a81740e5408667b39352086c462f37ef5337f6907
+SHA512: 5122f5fccce5684119858bbcc78ebe0b342928cd00dad6892409e6d9853c006bd1a56b60e980da8d81ca2116e946e38e17a24bc01bb7410adbdd61862c1e0884
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.3 adds structs, enums, opaque extern types,
+ typed pointers with arithmetic and dereference, arrays and indexing,
+ casts, sizeof, char/bool types, function values, and a library form
+ (files without fn main), enabling staged migration of the shell's
+ main.c. v0.3.1 allows cint/csize in ordinary function signatures so
+ migrated functions match the C int/size_t signatures exactly.
+ Generated C remains plain C with no added runtime.
  This package is published on the nightly channel only.
 
