@@ -297,6 +297,29 @@ Description: EniairOS compositor and shell (Wayland, wlroots-based)
  This package provides the /usr/bin/eniair-shell binary, the
  Wayland session entry and the default effects configuration.
 
+Package: eniair-shell
+Architecture: amd64
+Version: 0.4.0~nightly20261220
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1413
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~nightly20261220_amd64.deb
+Size: 654488
+MD5sum: 177a1829a7563ddc8f449151c79fe683
+SHA1: 078dfd8f405d88e7ec6eacf1d2a424cf24d6b430
+SHA256: c2109c43416da3e12cc109fa285eaf0a6bcbb11200a9e718772de8c2ac6c318e
+SHA512: e7da50687cd64eb04b168f831fd0ebeba7af88564a0d9ccb73c860fce12476c24688c7c6cd1fd588a1ba00af27c16a92a9f34627ffea7349b71ba5e884bb3bb7
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
 Package: eniairc
 Architecture: all
 Version: 0.1.0~nightly20261204
@@ -596,6 +619,46 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  migration of the shell's background box blur.
  v0.3.6 adds the cdouble type (C double) and floating-point literals,
  enabling migration of the shell's cairo drawing leaves.
+ Generated C remains plain C with no added runtime.
+ This package is published on the nightly channel only.
+
+Package: eniairc
+Architecture: all
+Version: 0.3.7~nightly20261220
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.3.7~nightly20261220_all.deb
+Size: 23326
+MD5sum: 05240e8da88e506781cf1da703deae06
+SHA1: a8540cf5828ee536c96dc0dd9e1c08a36ce974e9
+SHA256: 888b8f4cccb1ea73b4b6fffc6ee45cca48f0caca85160c213a2857b873125342
+SHA512: 29354484d4e846c266dbc851b1999699d901ee1f734d3c40734bab9df8942491f403736dfe49fc3f9f243a53600ef7c3e7197df2697552dafda359ab16bffec5
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.3 adds structs, enums, opaque extern types,
+ typed pointers with arithmetic and dereference, arrays and indexing,
+ casts, sizeof, char/bool types, function values, and a library form
+ (files without fn main), enabling staged migration of the shell's
+ main.c. v0.3.1 allows cint/csize in ordinary function signatures so
+ migrated functions match the C int/size_t signatures exactly.
+ v0.3.2 adds break/continue for while loops (plain C break/continue,
+ with defer of the exited blocks run just before, in reverse order).
+ v0.3.3 fixes generated C missing <stdbool.h> when bool appears only
+ as a type (struct field or signature) without a bool literal.
+ v0.3.4 allows the window-DSL reserved words (window/label/button/
+ on/click) as struct field names, so mirror definitions of main.c
+ structs with a label field can be written as-is.
+ v0.3.5 adds bitwise operators (& | ^ << >> ~, C precedence) and the
+ cu32 type (C uint32_t, with <stdint.h> emitted when used), enabling
+ migration of the shell's background box blur.
+ v0.3.6 adds the cdouble type (C double) and floating-point literals,
+ enabling migration of the shell's cairo drawing leaves.
+ v0.3.7 adds extern var declarations for external variables such as
+ stderr, enabling migration of the wallpaper loader.
  Generated C remains plain C with no added runtime.
  This package is published on the nightly channel only.
 
