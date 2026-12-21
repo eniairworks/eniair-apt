@@ -819,3 +819,50 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  Generated C remains plain C with no added runtime.
  This package is published on the nightly channel only.
 
+Package: eniairc
+Architecture: all
+Version: 0.3.9~nightly20261222
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.3.9~nightly20261222_all.deb
+Size: 27682
+MD5sum: a5908be8acc8070daa2336ae2fcad676
+SHA1: 5aa6c6a89f658faf793fde98e616f3b2f6b7483f
+SHA256: 0b3cad01a317dc3dddf59f7213e7016df4bcacd3ab639cfdf37e94e0cee87ebb
+SHA512: a99215d774fa191f6a0508276db88c67e611d14e50334ed7ab93b26d694737fdfe352b61789144f087375c5354f659eb7cf2015ee085713d953444987106c0b6
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.3 adds structs, enums, opaque extern types,
+ typed pointers with arithmetic and dereference, arrays and indexing,
+ casts, sizeof, char/bool types, function values, and a library form
+ (files without fn main), enabling staged migration of the shell's
+ main.c. v0.3.1 allows cint/csize in ordinary function signatures so
+ migrated functions match the C int/size_t signatures exactly.
+ v0.3.2 adds break/continue for while loops (plain C break/continue,
+ with defer of the exited blocks run just before, in reverse order).
+ v0.3.3 fixes generated C missing <stdbool.h> when bool appears only
+ as a type (struct field or signature) without a bool literal.
+ v0.3.4 allows the window-DSL reserved words (window/label/button/
+ on/click) as struct field names, so mirror definitions of main.c
+ structs with a label field can be written as-is.
+ v0.3.5 adds bitwise operators (& | ^ << >> ~, C precedence) and the
+ cu32 type (C uint32_t, with <stdint.h> emitted when used), enabling
+ migration of the shell's background box blur.
+ v0.3.6 adds the cdouble type (C double) and floating-point literals,
+ enabling migration of the shell's cairo drawing leaves.
+ v0.3.7 adds extern var declarations for external variables such as
+ stderr, enabling migration of the wallpaper loader.
+ v0.3.8 adds static fn for file-local functions, enabling migration
+ of the app loader without exporting its internal helpers.
+ v0.3.9 adds offsetof/container_of, the cfloat type (C float, with
+ 0.5f literals), multidimensional arrays, const declarations, extern
+ type forward declarations, self/mutual-referential structs, and an
+ as-cast precedence fix, so wl_list traversal and the eniair_server
+ mirror struct (float bar_alpha, char dock_pins[12][64]) can migrate.
+ Generated C remains plain C with no added runtime.
+ This package is published on the nightly channel only.
+
