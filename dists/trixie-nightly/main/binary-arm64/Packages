@@ -412,6 +412,29 @@ Description: EniairOS compositor and shell (Wayland, wlroots-based)
  This package provides the /usr/bin/eniair-shell binary, the
  Wayland session entry and the default effects configuration.
 
+Package: eniair-shell
+Architecture: arm64
+Version: 0.4.0~nightly20261222
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1685
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~nightly20261222_arm64.deb
+Size: 649024
+MD5sum: 6a97c83ae5eb3e340966f3834fab637e
+SHA1: 2cf6b039f0e3af9967ededb1a2de5efad0510244
+SHA256: 077205d92643632ab9404301b47abe79d37a9c201ce1fa7f742e767e6d196769
+SHA512: 0a2fe6cfa4cc7747a153a7299d6460193152fe4ddea4979d1cd1ca08af2e053924fa18f10101f69176d92e3549d015e4d002005d99f8d68d9e9fa3654e2c8772
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
 Package: eniairc
 Architecture: all
 Version: 0.1.0~nightly20261204
@@ -751,6 +774,48 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  enabling migration of the shell's cairo drawing leaves.
  v0.3.7 adds extern var declarations for external variables such as
  stderr, enabling migration of the wallpaper loader.
+ Generated C remains plain C with no added runtime.
+ This package is published on the nightly channel only.
+
+Package: eniairc
+Architecture: all
+Version: 0.3.8~nightly20261222
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.3.8~nightly20261222_all.deb
+Size: 23866
+MD5sum: f11a720592bd33f531d67b811d242a94
+SHA1: bc7feec52042a77f2b1f0c8246452de102b5a2d4
+SHA256: 66dd93962f2a66d684c34496375780041b5f3956efb2e98f26752cbcb834df65
+SHA512: 819e1c94287d9e0d2caf047b927838dce456b5f2be496d7d915e35f722dbaf660476a93b5ea8bfef0f7943abdf9c20158f96ca344a81952473693ddccaabbf72
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.3 adds structs, enums, opaque extern types,
+ typed pointers with arithmetic and dereference, arrays and indexing,
+ casts, sizeof, char/bool types, function values, and a library form
+ (files without fn main), enabling staged migration of the shell's
+ main.c. v0.3.1 allows cint/csize in ordinary function signatures so
+ migrated functions match the C int/size_t signatures exactly.
+ v0.3.2 adds break/continue for while loops (plain C break/continue,
+ with defer of the exited blocks run just before, in reverse order).
+ v0.3.3 fixes generated C missing <stdbool.h> when bool appears only
+ as a type (struct field or signature) without a bool literal.
+ v0.3.4 allows the window-DSL reserved words (window/label/button/
+ on/click) as struct field names, so mirror definitions of main.c
+ structs with a label field can be written as-is.
+ v0.3.5 adds bitwise operators (& | ^ << >> ~, C precedence) and the
+ cu32 type (C uint32_t, with <stdint.h> emitted when used), enabling
+ migration of the shell's background box blur.
+ v0.3.6 adds the cdouble type (C double) and floating-point literals,
+ enabling migration of the shell's cairo drawing leaves.
+ v0.3.7 adds extern var declarations for external variables such as
+ stderr, enabling migration of the wallpaper loader.
+ v0.3.8 adds static fn for file-local functions, enabling migration
+ of the app loader without exporting its internal helpers.
  Generated C remains plain C with no added runtime.
  This package is published on the nightly channel only.
 
