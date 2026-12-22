@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Tue, 22 Dec 2026 03:43:03 +0000
+Date: Tue, 22 Dec 2026 18:29:53 +0000
 Description: EniairOS official package repository (Eniair Works)
 Label: EniairOS
 Origin: EniairOS
 Suite: trixie
 MD5Sum:
- 77ca05ea5ed576c22010b7a216fc8891              211 Release
+ a25ed831dd065edfd41ef375eadf526e              211 Release
  82dd31ff26fb00591f70ea1d2253baa6            70178 main/binary-amd64/Packages
- e1717aad1f886d61d421b2ff9541a5ec            11057 main/binary-amd64/Packages.gz
+ 243bd66a6a772fbaa806ede0f8fadd4c            11057 main/binary-amd64/Packages.gz
  a07483ff97f2eedbbfd11098cf139263            38144 main/binary-arm64/Packages
- 6040c7aed0625589239653f2ffbc02eb             6418 main/binary-arm64/Packages.gz
+ c9fb3e55227473a34b1e04cca44cd0ac             6418 main/binary-arm64/Packages.gz
 SHA1:
- 7a37a8dd8cfa9486a3348484339954b3bcae92de              211 Release
+ 3d734a2e445d7a9705df2862893c1663641eb22c              211 Release
  0114a7b3f643215460f4f07b7dbb8d6d6a7ec39f            70178 main/binary-amd64/Packages
- c863017d539535a88a6dcfdba3a0f1866a1f2d81            11057 main/binary-amd64/Packages.gz
+ 14896f4a28114f594c131a95e0fca06bc4a67530            11057 main/binary-amd64/Packages.gz
  0dab806b0b6037f023490496fb3af9d111624815            38144 main/binary-arm64/Packages
- 936c9203e30945afe2ca752933c8bdfa18bbcf55             6418 main/binary-arm64/Packages.gz
+ 4f3e92cf28a8504df9f419090a08c75f51653af2             6418 main/binary-arm64/Packages.gz
 SHA256:
- a7759923d2ec17af867c048c0b891e84c04079e2d24e71d09b32f77c4d1bb14b              211 Release
+ 933d47304a9679814ad299176f5ecb033540cfe7fb9e456d59a75f664ddd06cf              211 Release
  df6d299145a94d9f14bd8e810aefedab6cfe0f2d89614bf31837bf7151fc06cd            70178 main/binary-amd64/Packages
- 59c29e58c266ddb040bbd86df1b5466fa24ac4e6fded8e2e9014e2b40c7b925f            11057 main/binary-amd64/Packages.gz
+ 7065556cb9232f942c8c6112a41ecdb967c8408d32a4960b76bc298e963c1616            11057 main/binary-amd64/Packages.gz
  c638d7123684d2bc702c22df9284bc782aa40ad66a63841e13b1385c1db7d41d            38144 main/binary-arm64/Packages
- 25546ce32a56adcb8c201c0a8b5478d7fdc17d4849ca42d1e6b51aae017d114c             6418 main/binary-arm64/Packages.gz
+ 99ad1beda27e972790f134ddc65ed6384617222145ba51396d87e641eb1a3dfe             6418 main/binary-arm64/Packages.gz
 SHA512:
- 0daf50cf13c1474de2ab04cecf478f52db4c8229f5d2895ec38b1be2649d4d5bcad51706f81a4e077533e06a0085a5010eaf4f79d638970131f27138ba505631              211 Release
+ 1609080aad63fc5a414e93cb1fab2c31beee7d8f1caaefa4a51caf06c5519fab6ddbe936b48b38c0da9c39ff128c63c3a9636b5111732a9d3066587e230be68b              211 Release
  6d2c0035c9e142ea648ad66fa28b42565aca8188a92387ac28dddef41ed7adb195fd9c6221e6ec45ff7a842a2cd16facdbdcd7cb1c84ef24bd34c1c6d1a100e7            70178 main/binary-amd64/Packages
- 4f3e628324933b3d8226ed442d2797351440690739a8cd186baf79becd3e163180b3e29485dd15eae40ede3c126da1b8ebbb58c122fcfe7c2b773ed34b8db8bd            11057 main/binary-amd64/Packages.gz
+ 5455a0a162f1d7cc33b66dfc3330457dbbe6673e85ea61a9016352432164dea559c30e960592179f931ab71ce17fd55e96af41ae053127ffd51a122268d17ff2            11057 main/binary-amd64/Packages.gz
  110e4ce971db7df288630348226cee63ee47ef2aad01570ac3e71c4e8cbff87aa4fc58e91915f3a263eb80e248f2e2e1b3bc77fa0a2a8aa6332b0f2a2aa0d54a            38144 main/binary-arm64/Packages
- 677c17c33878e50f7e7a09de0dc6f50a302cda985d6380eb41c5ef9ae82ec29c662ab0732b59a8e1002a35c60738febc9f29b5366620a946697f423230fddcc9             6418 main/binary-arm64/Packages.gz
+ ac15387ede0c251169a061ff1a8e3a413a6e1df82cc0bf08f2a86bf90285902a562e3bfba9e75dfaf72f10013ec8192fd15b498a1e13a13e2387f4be20022404             6418 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRh953NyhPsGhTn4687FFwwBoV3vgUCaynxxwAKCRA7FFwwBoV3
-vr6PAP96uJJwRU65G/CuOlLWyLGBgoZIiehw5Pa4QZQOgpQr7wEAu146+8xqpLrd
-sZ4wppjpy3qmXRYqZDj6PRdRPePZSg4=
-=5sK/
+iHUEARYKAB0WIQRh953NyhPsGhTn4687FFwwBoV3vgUCayrBoQAKCRA7FFwwBoV3
+vrNKAQCfZzBcnrhF2AASUiBASmjiwQAo5QSVu7+XvoxXQGcmQAD8CdpXfkT+gD93
+gSRiDT6hku+RZs5gaDLr/z19ppkGbwk=
+=xNyY
 -----END PGP SIGNATURE-----
