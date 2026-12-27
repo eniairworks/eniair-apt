@@ -621,6 +621,29 @@ Description: EniairOS compositor and shell (Wayland, wlroots-based)
 
 Package: eniair-shell
 Architecture: amd64
+Version: 0.4.0~nightly20261227.3
+Priority: optional
+Section: x11
+Maintainer: Eniair Works <eniair@eniairos.local>
+Installed-Size: 1467
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), pkexec
+Filename: pool/main/e/eniair-shell/eniair-shell_0.4.0~nightly20261227.3_amd64.deb
+Size: 672996
+MD5sum: ecde7e65b9aca0623fba15278e40cd2f
+SHA1: be1ce36995177202905ff2687ffc58c915696f48
+SHA256: 71b9943599407da6e2121fb9f8fbac6152e5fdf8fbd8739eb557d8c3ee7ed5ef
+SHA512: d5fe5d47c6f2fbd06a0be414b2506997c661efec2a132b674fb28ec5823a3a05cdfab175b80bbfa093ab099313d734efc061309f4fe906ed1b9877f96f4b4093
+Homepage: https://eniair.example/
+Description: EniairOS compositor and shell (Wayland, wlroots-based)
+ EniairOS の顔になる自作コンポジタ／シェル。wlroots の上に
+ ウィンドウの挙動・上部バー・Dock・ランチャー・Wi-Fi パネル・
+ 日本語入力リレーを自分で書いたもの。軽さと美しさの両立が憲法。
+ .
+ This package provides the /usr/bin/eniair-shell binary, the
+ Wayland session entry and the default effects configuration.
+
+Package: eniair-shell
+Architecture: amd64
 Version: 0.4.0~nightly20261227
 Priority: optional
 Section: x11
@@ -751,6 +774,58 @@ Description: EniairC - EniairOS dedicated tiny language transpiling to C
  casts, sizeof, char/bool types, function values, and a library form
  (files without fn main), enabling staged migration of the shell's
  main.c. Generated C remains plain C with no added runtime.
+ This package is published on the nightly channel only.
+
+Package: eniairc
+Architecture: all
+Version: 0.3.10~nightly20261227
+Priority: optional
+Section: devel
+Maintainer: Eniair Works <eniair@eniairos.local>
+Depends: python3
+Recommends: gcc
+Filename: pool/main/e/eniairc/eniairc_0.3.10~nightly20261227_all.deb
+Size: 31422
+MD5sum: 290ece8aecc4d5f840fce2c260a9232a
+SHA1: 476eb1dc2a61eb171fd12d15cc7c47b2b5344b98
+SHA256: a5b579d2a886821ac4673f42bd506923b5ee2d5d146558dc2b0b8bc695bbdbfe
+SHA512: dc92ba1a36819788369c6e24cb0e4f1f902d1e7bdc9be337ba94832814dec0b704353fbfeba7f1943bc0843713aedfa6d519ede9561631966278a0273f940d6a
+Description: EniairC - EniairOS dedicated tiny language transpiling to C
+ EniairC is a small programming language for EniairOS. It transpiles
+ to plain C (Vala-style) and has no runtime of its own, so programs
+ stay as light as C. v0.3 adds structs, enums, opaque extern types,
+ typed pointers with arithmetic and dereference, arrays and indexing,
+ casts, sizeof, char/bool types, function values, and a library form
+ (files without fn main), enabling staged migration of the shell's
+ main.c. v0.3.1 allows cint/csize in ordinary function signatures so
+ migrated functions match the C int/size_t signatures exactly.
+ v0.3.2 adds break/continue for while loops (plain C break/continue,
+ with defer of the exited blocks run just before, in reverse order).
+ v0.3.3 fixes generated C missing <stdbool.h> when bool appears only
+ as a type (struct field or signature) without a bool literal.
+ v0.3.4 allows the window-DSL reserved words (window/label/button/
+ on/click) as struct field names, so mirror definitions of main.c
+ structs with a label field can be written as-is.
+ v0.3.5 adds bitwise operators (& | ^ << >> ~, C precedence) and the
+ cu32 type (C uint32_t, with <stdint.h> emitted when used), enabling
+ migration of the shell's background box blur.
+ v0.3.6 adds the cdouble type (C double) and floating-point literals,
+ enabling migration of the shell's cairo drawing leaves.
+ v0.3.7 adds extern var declarations for external variables such as
+ stderr, enabling migration of the wallpaper loader.
+ v0.3.8 adds static fn for file-local functions, enabling migration
+ of the app loader without exporting its internal helpers.
+ v0.3.9 adds offsetof/container_of, the cfloat type (C float, with
+ 0.5f literals), multidimensional arrays, const declarations, extern
+ type forward declarations, self/mutual-referential structs, and an
+ as-cast precedence fix.
+ v0.3.10 adds global variable definitions (var/static var/const var
+ with array, designated and C-macro initializers), header generation
+ (--header) for sharing declarations, extern typedef, ci64/cu64
+ types, value fields of extern types, define directives for feature
+ macros, and C-macro array dimensions, so the shell's declarations
+ (includes, constants, enums, structs, vtables) can live in .ec.
+ Generated C remains plain C with no added runtime.
  This package is published on the nightly channel only.
 
 Package: eniairc
